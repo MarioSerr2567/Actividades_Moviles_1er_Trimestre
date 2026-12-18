@@ -1,0 +1,9 @@
+{
+  "expo": {
+    "name": "Radios del Mundo",
+    "slug": "rn-radio",
+    "orientation": "portrait",
+    "android": {"package":"com.serra.rnradio"},
+    "plugins": [["expo-build-properties", {"android":{"usesCleartextTraffic":true}}]]
+  }
+}

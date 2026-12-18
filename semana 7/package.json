@@ -1,0 +1,10 @@
+{
+  "name":"ej_semana_7","private":true,"version":"1.0.0","main":"expo/AppEntry.js",
+  "scripts":{"start":"expo start","android":"expo start --android","check":"tsc --noEmit"},
+  "dependencies":{
+    "expo":"~54.0.33","react":"19.1.0","react-native":"0.81.5",
+    "react-native-safe-area-context":"~5.6.0","react-native-paper":"^5.14.5",
+    "@expo/vector-icons":"^15.0.3","@react-native-picker/picker":"2.11.1"
+  },
+  "devDependencies":{"typescript":"~5.9.2","@types/react":"~19.1.10"}
+}
